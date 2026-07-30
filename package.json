@@ -1,0 +1,23 @@
+{
+  "name": "sf-campaign-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Salesforce Campaign + CampaignMember agent toolkit. REST API client with refresh-token OAuth, designed to be driven by a Cursor/Claude agent or run directly from the CLI.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sf": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  }
+}

@@ -1,0 +1,8 @@
+First Name,Last Name,Email,Company,Job Title
+Alice,Adams,alice@acme.com,Acme,VP Engineering
+Bob,Brown,bob@beta.io,Beta Labs,CTO
+Carol,Chen,carol@gamma.xyz,Gamma Protocol,Head of Security
+Alice,Adams,ALICE@acme.com,Acme,VP Engineering
+Dave,NoEmail,,Delta,Analyst
+Erin,Evans,erin@gmail.com,,Advisor
+Frank,,frank@new-protocol.io,,Engineer
